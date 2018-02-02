@@ -20,5 +20,5 @@ b.children.append(c)
 b.children.append(d)
 
 for e in a:
-    print e
+    print e.data
 ```
